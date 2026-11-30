@@ -1,0 +1,23 @@
+{
+    "name": "themusicdev/cakephp-search",
+    "description": "Site search for CakePHP on SEAL and Loupe (PHP and SQLite only), with a search log",
+    "type": "cakephp-plugin",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.2",
+        "cakephp/cakephp": "^5.3",
+        "cakephp/migrations": "^5.0",
+        "cmsig/seal": "~0.12.19",
+        "cmsig/seal-loupe-adapter": "~0.12.19"
+    },
+    "autoload": {
+        "psr-4": {
+            "TheMusicDev\\Search\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "TheMusicDev\\Search\\Test\\": "tests/"
+        }
+    }
+}
