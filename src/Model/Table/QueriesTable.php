@@ -61,7 +61,8 @@ class QueriesTable extends Table
                 'times' => $query->func()->count('*'),
                 'opened' => $query->func()->count($this->aliasField('clicked')),
                 'results' => $query->func()->max($this->aliasField('results')),
-                'last' => $query->func()->max($this->aliasField('created')),
+                // Without the type, max() reads the date as a number: only the year is left.
+                'last' => $query->func()->max($this->aliasField('created'), ['datetime']),
             ])
             ->groupBy($this->aliasField('words'))
             ->orderByDesc('times')
