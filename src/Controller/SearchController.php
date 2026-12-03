@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace TheMusicDev\Search\Controller;
 
-use App\Controller\AppController;
+use Cake\Controller\Controller;
 use Cake\Core\Configure;
 use Cake\Http\Exception\NotFoundException;
 use Cake\Http\Response;
@@ -16,7 +16,7 @@ use Throwable;
 /**
  * The search page and the step through which a result is opened.
  */
-class SearchController extends AppController
+class SearchController extends Controller
 {
     /**
      * @return void
