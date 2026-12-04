@@ -1,6 +1,6 @@
 <?php
 /**
- * @var \App\View\AppView $this
+ * @var \Cake\View\View $this
  * @var string $words
  * @var list<array<string, mixed>> $results
  * @var int|null $queryId
